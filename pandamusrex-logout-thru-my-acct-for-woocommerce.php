@@ -1,9 +1,9 @@
 <?php
 /**
- * Plugin Name: Log Out Through My Account Page for WooCommerce
- * Version: 1.0.0
- * Plugin URI: https://github.com/pandamusrex/logout-through-my-account-for-woocommerce
- * Description: All users must exit through their WooCommerce my-account page.
+ * Plugin Name: PandamusRex Log Out Thru My Acct for WooCommerce
+ * Version: 1.1.0
+ * Plugin URI: https://github.com/pandamusrex/pandamusrex-logout-thru-my-acct-for-woocommerce
+ * Description: All customers must logout through their WooCommerce my-account page.
  * Author: PandamusRex
  * Author URI: https://www.github.com/pandamusrex/
  * License: GPL v2 or later
@@ -11,7 +11,7 @@
  * Requires at least: 6.4
  * Tested up to: 6.8
  *
- * Text Domain: logout-through-my-account-for-woocommerce
+ * Text Domain: pandamusrex-logout-thru-my-acct
  * Domain Path: /lang/
  *
  * @package WordPress
@@ -23,7 +23,7 @@ if ( ! defined( 'ABSPATH' ) ) {
     exit;
 }
 
-class PandamusRex_LogOut_Through_My_Account_for_WooCommerce {
+class PandamusRex_Logout_Thru_My_Acct_for_WooCommerce {
     private static $instance;
 
     public static function get_instance() {
@@ -42,7 +42,6 @@ class PandamusRex_LogOut_Through_My_Account_for_WooCommerce {
     }
 
     function logout_url( $url ) {
-
         // Don't call WooCommerce is_account_page if it isn't defined
         if ( ! function_exists( 'is_account_page' ) ) {
             return $url;
@@ -68,4 +67,4 @@ class PandamusRex_LogOut_Through_My_Account_for_WooCommerce {
     }
 }
 
-PandamusRex_LogOut_Through_My_Account_for_WooCommerce::get_instance();
+PandamusRex_Logout_Thru_My_Acct_for_WooCommerce::get_instance();
